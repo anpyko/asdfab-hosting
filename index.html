@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ASDF AB is a Swedish consultancy working in research, technology and product development.">
+  <title>ASDF AB</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f2ea;
+      --ink: #1d3129;
+      --muted: #465850;
+      --line: #c9cfc5;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }
+    main {
+      display: grid;
+      min-height: calc(100svh - 3.75rem);
+      grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    }
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(2rem, 6vw, 8rem);
+    }
+    h1 {
+      font: 400 clamp(3.65rem, 7.5vw, 9.5rem)/.93 Georgia, serif;
+      letter-spacing: -.07em;
+      margin: 0 0 2.15rem;
+      white-space: nowrap;
+    }
+    p {
+      max-width: 24rem;
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 1.65vw, 1.4rem);
+      line-height: 1.55;
+    }
+    .contact {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .75rem;
+      width: min(100%, 24rem);
+      margin-top: 2.5rem;
+      padding: .85rem 0;
+      border-block: 1px solid var(--line);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact:hover { text-decoration: underline; text-underline-offset: .25em; }
+    .contact:focus-visible { outline: 2px solid currentColor; outline-offset: .3rem; }
+    .legal {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .4rem 1.5rem;
+      min-height: 3.75rem;
+      padding: .8rem clamp(2rem, 6vw, 8rem);
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.5;
+    }
+    .legal span:first-child { font-weight: 650; color: var(--ink); }
+    figure { position: relative; margin: 0; min-height: 100%; background: #ccd7d3; }
+    img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    @media (max-width: 720px) {
+      main { grid-template-columns: 1fr; min-height: auto; }
+      section { padding: clamp(2rem, 9vw, 4.5rem); }
+      h1 { margin-bottom: 1.5rem; }
+      .contact { margin-top: 1.75rem; }
+      figure { min-height: clamp(14rem, 44svh, 31rem); }
+      .legal { flex-direction: column; align-items: flex-start; padding-inline: clamp(2rem, 9vw, 4.5rem); }
+    }
+    @media (max-width: 350px) { h1 { font-size: 3.25rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section aria-labelledby="company">
+      <h1 id="company">ASDF AB</h1>
+      <p>We turn research into practical technology through technical analysis, product development and testing.</p>
+      <a class="contact" href="mailto:info@asdfab.se">info@asdfab.se <span aria-hidden="true">↗</span></a>
+    </section>
+    <figure>
+      <!-- Photo by Stockholm Paris Studio: https://unsplash.com/photos/bW5g0NpSOIg -->
+      <img src="stockholm-archipelago.jpg" alt="A small island in the Stockholm archipelago">
+    </figure>
+  </main>
+  <footer class="legal"><span>ASDF AB</span><span>Company registration no. 559490-9771</span><span>Registered office: Täby, Sweden</span></footer>
+</body>
+</html>
